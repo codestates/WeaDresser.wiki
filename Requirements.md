@@ -24,7 +24,7 @@
 <summary>홈 화면</summary>
 <div markdown="1">  
  
-- 현재 유저 위치의 날씨
+- 현재 유저 위치의 날씨(위치 및 날씨 api 사용)
 - 로그인 안했을 경우 혹은 과거의 유저 데이터가 없을 경우 랜덤한 타 유저의 이미지
 - 로그인 한 경우 그리고 과거의(꼭 과거 뿐만이 아니라 현재 날씨와 비슷한 날씨에 유저가 작성한 글이 없는 경우) 유저 데이터가 있는경우 해당 유저의 과거 이미지
 - 현재 최다 좋아요를 받은 유저의 이미지
@@ -105,28 +105,29 @@
 
 ## Advanced
 <details>
-<summary>랜딩 페이지</summary>
+<summary>다이어리 업로드 기능</summary>
 <div markdown="1">       
 
- - 참여중인 방에는 '참여중인 모각코입니다' 표시 
+ - 이미지 촬영 업로드 기능
+ - 
 
 </div>
 </details>
 
 <details>
-<summary>모각코 방 정보</summary>
+<summary>Outfit Of The Day List(다른 유저가 올린 코디 리스트 페이지)</summary>
 <div markdown="1">       
 
- - 채팅기능 추가
+ - 이미지 슬라이드의 
 
 </div>
 </details>
 
 <details>
-<summary>카카오 맵</summary>
+<summary>홈 화면</summary>
 <div markdown="1">       
 
- - 현재위치에서 약속장소까지 길찾기 혹은 카카오로 길찾기 기능 연동시키기
+ - 지도 api에 추가로 해당 위치를 검색 및 클릭시 위치가 수정 되어 
 
 </div>
 </details>
