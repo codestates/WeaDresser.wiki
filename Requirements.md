@@ -105,11 +105,19 @@
 
 ## Advanced
 <details>
+<summary>회원가입</summary>
+<div markdown="1">       
+
+ - 회원 가입시 인증 메일 발송 (메일러)
+
+</div>
+</details>
+
+<details>
 <summary>다이어리 업로드 기능</summary>
 <div markdown="1">       
 
  - 이미지 촬영 업로드 기능
- - 
 
 </div>
 </details>
@@ -118,7 +126,8 @@
 <summary>Outfit Of The Day List(다른 유저가 올린 코디 리스트 페이지)</summary>
 <div markdown="1">       
 
- - 이미지 슬라이드의 
+ - 이미지 슬라이드 클릭했을때 모달창으로 확대되어 표시
+ - 무한 스크롤
 
 </div>
 </details>
@@ -127,7 +136,8 @@
 <summary>홈 화면</summary>
 <div markdown="1">       
 
- - 지도 api에 추가로 해당 위치를 검색 및 클릭시 위치가 수정 되어 
+ - 지도 api에 추가로 해당 위치를 검색 및 클릭시 위치가 수정 되어 해댕 위치의 날씨를 보여 줌 (위치검색)
+ - 다크모드 / 라이트모드 구현
 
 </div>
 </details>
@@ -136,17 +146,15 @@
 ## Nightmare
 
 <details>
-<summary>모각코 참여, 모각코 만들기</summary>
+<summary>다이어리 업로드 기능</summary>
 <div markdown="1">       
 
-  - 지역인증 기능추가 (누군가 장난으로 아무 방에 참여하여 참여 인원수를 차지 하는 일이 없도록 지역이 인증된사람만 지역내 모임을 갈 수 있음)
+  - 머신러닝을 이용한 자동 해시태그 생성
+  - Docker를 이용한 개발환경 구축
+  - drag & drop 으로 이미지 업로드
 
 </div>
 </details>
- 
-
-마이페이지에 본인이 참여중인 방 목록(참여 할 수 있는 방의 최대 개수 및 만들 수 있는 방의 최대 개수를 제한하면 좋을거 같습니다. 밑에서 말한 일이 일어나지 않도록) 
- ㄴ 어차피 지역인증 기능 있으면 해결됨. 그리고 방 최대개수 정해놓는건 자율성 통제라는 생각이 든다.
 
 
 
