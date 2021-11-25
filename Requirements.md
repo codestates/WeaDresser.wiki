@@ -145,6 +145,7 @@
   - 머신러닝을 이용한 자동 해시태그 생성
   - Docker를 이용한 개발환경 구축
   - drag & drop 으로 이미지 업로드
+  - nodemailer 코드인증 시 타이머 작동(5:00)
 
 </div>
 </details>
