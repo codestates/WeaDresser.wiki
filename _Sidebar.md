@@ -8,4 +8,4 @@
 - [Prototype](https://github.com/codestates/Fantastic-Four/wiki/Prototype)
 - [DB Schema](https://github.com/codestates/Fantastic-Four/wiki/DB-Schema) 
 - [API Docs]()
-- [Tech Architecture]()
+- [Tech Architecture](https://github.com/codestates/Fantastic-Four/wiki/Tech-Architecture)
