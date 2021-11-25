@@ -5,7 +5,7 @@
 
 # Software Requirement 
 - [Requirement](https://github.com/codestates/Fantastic-Four/wiki/Requirements)
-- [Prototype]()
+- [Prototype](https://github.com/codestates/Fantastic-Four/wiki/Prototype)
 - [DB Schema](https://github.com/codestates/Fantastic-Four/wiki/DB-Schema) 
 - [API Docs]()
 - [Tech Architecture]()
