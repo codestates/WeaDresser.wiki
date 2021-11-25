@@ -67,14 +67,6 @@
 </div>
 </details>
 
-<details>
-<summary>내모임 홈페이지</summary>
-<div markdown="1">       
-
-- `Room` 컴퍼넌트에 라우터 기능 추가하여 클릭시 < 모각코 방 정보 > 페이지로 이동
-
-</div>
-</details>
 
 <details>
 <summary>Outfit Of The Day List(다른 유저가 올린 코디 리스트 페이지)</summary>
