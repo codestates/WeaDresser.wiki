@@ -4,7 +4,7 @@
 - [Team Rule](https://github.com/codestates/Fantastic-Four/wiki/Team-rules) 
 
 # Software Requirement 
-- [Requirement]()
+- [Requirement](https://github.com/codestates/Fantastic-Four/wiki/Requirements)
 - [Prototype]()
 - [DB Schema](https://github.com/codestates/Fantastic-Four/wiki/DB-Schema) 
 - [API Docs]()
