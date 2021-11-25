@@ -1,6 +1,6 @@
 # Weadresser 
 - [About]() 
-- [Team Info]() 
+- [Team Info](https://github.com/codestates/Fantastic-Four/wiki/Team-Info) 
 - [Team Rule]() 
 
 # Software Requirement 
