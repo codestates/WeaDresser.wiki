@@ -149,6 +149,15 @@
 
 </div>
 </details>
+<details>
+<summary>비활성 버튼 처리</summary>
+<div markdown="1">       
+
+  - 유효성 체크시 비활성 버튼 전처리 
+  - ex) 해당 alert 메세지 보여주기  
+
+</div>
+</details>
 
 
 
