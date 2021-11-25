@@ -1,6 +1,6 @@
 # Weadresser 
 - [About]() 
-- [Team]() 
+- [Team Info.]() 
 - [Team Rule]() 
 
 # Software Requirement 
