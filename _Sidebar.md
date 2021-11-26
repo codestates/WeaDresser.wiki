@@ -1,4 +1,4 @@
-# Weadresser 
+# WeaDresser 
 - [About](https://github.com/codestates/Fantastic-Four/wiki) 
 - [Team Information](https://github.com/codestates/Fantastic-Four/wiki/Team-Information) 
 - [Team Rule](https://github.com/codestates/Fantastic-Four/wiki/Team-rules) 
