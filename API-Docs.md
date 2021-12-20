@@ -1,4 +1,4 @@
-# 🔗[Gitbook api 상세]
+# 🔗[Gitbook api 상세](https://app.gitbook.com/o/PhDOpdhkSK8gIk6e3GSE/s/uC5IfEIUrQOCv4eX2YgE/c/lrOR6j1iXUorwXIceZm2/reference/weadresser)
 
 <img width="614" alt="스크린샷 2021-12-20 오후 10 31 25" src="https://user-images.githubusercontent.com/78589751/146798892-7bf1e6de-eb12-4c5a-8b64-4b8e7afaf032.png">
 <img width="614" alt="스크린샷 2021-12-20 오후 10 31 37" src="https://user-images.githubusercontent.com/78589751/146798898-866920c4-80c2-419c-b2e2-2405e1ba249b.png">
