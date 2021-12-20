@@ -1,4 +1,6 @@
-# 🔗[Gitbook api 상세]<img width="614" alt="스크린샷 2021-12-20 오후 10 31 25" src="https://user-images.githubusercontent.com/78589751/146778433-b4efae1e-7793-4d35-8c20-4c238838e552.png">
+# 🔗[Gitbook api 상세]
+
+<img width="614" alt="스크린샷 2021-12-20 오후 10 31 25" src="https://user-images.githubusercontent.com/78589751/146778433-b4efae1e-7793-4d35-8c20-4c238838e552.png">
 <img width="614" alt="스크린샷 2021-12-20 오후 10 31 37" src="https://user-images.githubusercontent.com/78589751/146778451-c41eeae6-4736-46e2-8d7f-14456483ccbb.png">
 <img width="609" alt="스크린샷 2021-12-20 오후 10 31 50" src="https://user-images.githubusercontent.com/78589751/146778462-dcd0b6e8-f1f4-49f4-a592-d4462ff6b8f4.png">
 <img width="604" alt="스크린샷 2021-12-20 오후 10 39 07" src="https://user-images.githubusercontent.com/78589751/146778466-0bf92f6b-d5b5-413d-8037-098253faecd4.png">
